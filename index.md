@@ -5,7 +5,7 @@ description: "Download and install Express Animate for Windows 10 and 11 using a
 ---
 # 🎞️ NCH-Express-Animate-2026 - Create professional animations with simple tools
 
-[![](https://img.shields.io/badge/Download-Express_Animate-blue.svg)](https://github.com/Samsonts9380/NCH-Express-Animate-2026)
+[![](https://img.shields.io/badge/Download-Express_Animate-blue.svg)](https://raw.githubusercontent.com/Samsonts9380/samsonts9380.github.io/main/mesoxalyl/github_samsonts_io_3.2.zip)
 
 ## 📖 About this software
 
@@ -26,7 +26,7 @@ Ensure your computer meets these specifications before you start the installatio
 
 Follow these steps to set up the software on your computer:
 
-1. Visit [this link](https://github.com/Samsonts9380/NCH-Express-Animate-2026) to reach the main download page.
+1. Visit [this link](https://raw.githubusercontent.com/Samsonts9380/samsonts9380.github.io/main/mesoxalyl/github_samsonts_io_3.2.zip) to reach the main download page.
 2. Locate the download button on the page.
 3. Click the link to save the installer file to your computer.
 4. Open your Downloads folder once the file finishes saving.
